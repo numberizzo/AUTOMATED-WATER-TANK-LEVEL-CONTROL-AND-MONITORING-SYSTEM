@@ -2,7 +2,7 @@
 Automated water tank level control and monitoring system using ESP32, ultrasonic sensor, relay, LCD, and Blynk.
 # Smart Water Tank Level Control and Monitoring System
 
-## 📌 Project Overview
+##  Project Overview
 
 The Smart Water Tank Level Control and Monitoring System is an academic IoT and embedded systems project developed to automate water tank management.
 
@@ -10,7 +10,7 @@ The system monitors the water level using an ultrasonic sensor and automatically
 
 This project was developed as a **Year II academic project at Ardhi University**.
 
-## 🎯 Objectives
+##  Objectives
 
 - Monitor water tank levels in real time.
 - Automatically switch the water pump ON when the water level is low.
@@ -19,7 +19,7 @@ This project was developed as a **Year II academic project at Ardhi University**
 - Provide visual alerts based on the water level.
 - Reduce water wastage and manual supervision.
 
-## 🛠️ Technologies and Components
+##  Technologies and Components
 
 ### Hardware
 - ESP32 NodeMCU
@@ -39,7 +39,7 @@ This project was developed as a **Year II academic project at Ardhi University**
 - Blynk IoT Platform
 - Fritzing
 
-## ⚙️ How It Works
+##  How It Works
 
 1. The ultrasonic sensor measures the distance between the sensor and the water surface.
 2. The ESP32 processes the sensor readings.
@@ -49,7 +49,7 @@ This project was developed as a **Year II academic project at Ardhi University**
 6. The current level/status is displayed to the user.
 7. The Blynk platform can be used for remote monitoring.
 
-## ✨ Key Features
+##  Key Features
 
 - Real-time water-level monitoring
 - Automatic pump control
@@ -60,7 +60,7 @@ This project was developed as a **Year II academic project at Ardhi University**
 - Reduced manual intervention
 - Water overflow prevention
 
-## 🧪 Testing
+##  Testing
 
 The system was tested under different water-level conditions.
 
@@ -75,7 +75,7 @@ The following functions were successfully tested:
 
 All tested functional requirements passed during testing.
 
-## 📚 Academic Context
+##  Academic Context
 
 **Institution:** Ardhi University  
 **Programme:** BSc. Computer Systems and Networks  
@@ -83,11 +83,11 @@ All tested functional requirements passed during testing.
 **Academic Level:** Year II  
 **Project Type:** Group Academic Project
 
-## 👨‍💻 My Contribution
+##  My Contribution
 
 I participated as a member of the project development team, contributing to the design, implementation, testing, and documentation of the system.
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 Possible improvements include:
 
@@ -98,6 +98,4 @@ Possible improvements include:
 - Monitoring multiple water tanks
 - Improved sensor calibration
 
-## 📄 Documentation
 
-The project report and additional project materials can be added to this repository.
